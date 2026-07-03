@@ -1,0 +1,16 @@
+containermanager (2.0.0-1) unstable; urgency=medium
+
+  * Add multi-architecture support (amd64, i386, arm64, armhf)
+  * Architecture selector in creation wizard
+  * Architecture shown in container config summary
+  * Backward compatible — defaults to amd64
+
+containermanager (1.0.0-1) unstable; urgency=medium
+
+  * Initial release
+  * Create/start/stop/delete LXC containers
+  * Embedded QTermWidget terminal with lxc-attach
+  * Automatic shell detection (zsh, bash, sh)
+  * 17 distribution icons with polkit privilege escalation
+
+ -- Container Manager Author <zwariad@gmail.com>  Fri, 03 Jul 2026 16:30:00 +0100

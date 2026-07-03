@@ -1,0 +1,27 @@
+Source: containermanager
+Section: admin
+Priority: optional
+Maintainer: Container Manager Author <zwariad@gmail.com>
+Build-Depends: debhelper-compat (= 13),
+               g++,
+               pkg-config,
+               qtbase5-dev,
+               libqtermwidget5-1-dev,
+               python3-dev,
+Standards-Version: 4.6.2
+Homepage: https://github.com/user/cont-manager
+
+Package: containermanager
+Architecture: amd64
+Depends: ${shlibs:Depends},
+         ${misc:Depends},
+         python3 (>= 3.10),
+         python3-pyqt5,
+         lxc (>= 1:5.0),
+         libqtermwidget5-1,
+         policykit-1,
+Description: LXC container manager with embedded terminal
+ A graphical application to create, start, stop, and delete
+ LXC containers with an embedded QTermWidget terminal emulator.
+ Supports 17 Linux distributions with auto-detection of
+ available shells (zsh, bash, sh).

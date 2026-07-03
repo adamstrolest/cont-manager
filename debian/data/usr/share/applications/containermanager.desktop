@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Container Manager
+Comment=Manage LXC containers
+Exec=pkexec /opt/cont-manager/bin/cont-manager
+Icon=containermanager
+Categories=System;Utility;
+Terminal=false

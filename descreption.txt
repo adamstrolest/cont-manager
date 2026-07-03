@@ -1,0 +1,35 @@
+
+ =============================== User friendly container manager =============================================
+
+
+
+Discreption : an applicatiuon made bypython and qt to manage xlc containers
+the user can create run and delete and manage containers with a user-friendly interface
+so select this folder as project folder and build  the app in the ./bin for code  it scans for  xlc container installed out-of application ( with lxc --list or something    ) if root needed it uses pkexec
+for ui i will make some in=mages that i can :
+fed.svg : fedora
+arch.svg : archlinux
+deb.svg : debian
+ubuntu.svg : ubuntu
+alpine : alpine.svg
+wizard-create.svg : u can user it in the creation wizard
+etc that u find
+all thease are stored in the ./assets folder
+the main ui :
+a big + button : create a container
+another trash button : delete
+a play button start the container
+the app must be multi-tabed
+it has a wizard when creation
+1 : welcome
+2 : container name and desc
+3 : disto and version ( u can use the icons )
+4 : configration
+5 : finish and summery
+
+cont opens in a virtual termial in a tab in the window
+
+
+
+
+NOTE if there is missing icons i will bring it

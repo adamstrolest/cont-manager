@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1.0/policyconfig.dtd">
+<policyconfig>
+  <vendor>Container Manager</vendor>
+  <vendor_url>https://github.com/user/cont-manager</vendor_url>
+  <icon_name>container-manager</icon_name>
+
+  <action id="com.containermanager.pkexec.cont-manager">
+    <description>Run Container Manager</description>
+    <description xml:lang="en">Run Container Manager</description>
+    <message>You need root to access Linux Container Manager</message>
+    <message xml:lang="en">You need root to access Linux Container Manager</message>
+    <defaults>
+      <allow_any>auth_admin_keep</allow_any>
+      <allow_inactive>auth_admin_keep</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/opt/cont-manager/bin/cont-manager</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+</policyconfig>

@@ -1,0 +1,37 @@
+Container Manager - Third Party Licenses & Attribution
+======================================================
+
+This program includes distribution logo icons obtained from
+the Eleven Icon Theme and Wikimedia Commons, each under their
+respective licenses as noted below.
+
+Files from Eleven Icon Theme (https://github.com/mjkim0727/Eleven-icon-theme)
+licensed under the GNU General Public License v3.0 (GPL-3.0):
+  assetes/arch.svg
+  assetes/centos.svg
+  assetes/deb.svg
+  assetes/fed.svg
+  assetes/kali.svg
+  assetes/openmandriva.svg
+  assetes/opensuse.svg
+  assetes/oracle.svg
+  assetes/ubuntu.svg
+
+Files from Wikimedia Commons (permissive / public-domain equivalent):
+  assetes/gentoo.svg       - Gentoo Linux logo (matte)
+  assetes/slackware.svg    - Slackware Linux logo
+
+Other distro icons:
+  assetes/alpine.svg        - Alpine Linux (BSD-2)
+  assetes/alma.svg          - AlmaLinux OS Foundation (MIT)
+  assetes/altlinux.svg      - ALT Linux (linuxcontainers.org - CC BY-NC-SA 4.0)
+  assetes/devuan.svg        - Devuan project (public domain)
+  assetes/rocky.svg         - Rocky Linux Foundation (MIT)
+  assetes/void.svg          - Void Linux (BSD)
+  assetes/wizard-create.svg - KDE ubiquity-kde (LGPL-2.1+ / GPL-2.0+)
+
+App icon:
+  assetes/app-icon.svg      - Original work by Container Manager author
+  assetes/app-icon.png      - PNG render of app-icon.svg
+
+The full GNU General Public License v3.0 is included in the LICENSE file.
